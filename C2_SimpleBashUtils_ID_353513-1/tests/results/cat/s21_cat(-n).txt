@@ -1,0 +1,50 @@
+     1	Hello World
+     2	
+     3	
+     4	
+     5	
+     6	
+     7	gcc -Wall -Wextra -Werror -pedantic -g -std=c11
+     8		clang-format -i
+     9	
+    10	#			
+    11	
+    12		clang-format -n
+    13	
+    14	I finished
+    15	weSHello
+    16	
+    17	
+    18	
+    19	
+    20	
+    21	
+    22			World
+    23	
+    24	I am here
+    25	
+    26	
+    27	
+    28	
+    29	Now i finished here!!!
+    30	
+    31	
+    32	test3
+    33	
+    34		test3.1
+    35	test3.2
+    36	
+    37	Hello World!!!
+    38	
+    39	clang-format -i
+    40	clang-format -n
+    41	
+    42	gcc -Wall -Wextra -Werror -pedantic -g -std=c11 -D_POSIX_C_SOURCE=200809L
+    43	
+    44	valgrind --tool=memcheck --leak-check=yes --leak-check=full
+    45	
+    46	./s21_cat -e -s -b -t /home/qylejust/Desktop/TestFiles/test1.txt
+    47	
+    48	./s21_grep -e pattern /home/qylejust/Desktop/TestFiles/test2.txt -i -n
+    49	
+    50	Finished

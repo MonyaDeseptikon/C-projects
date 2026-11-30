@@ -1,0 +1,6 @@
+data/test1.txt:1:Hello World
+data/test1.txt:14:I finished
+data/test3.txt:6:Hello World!!!
+data/test3.txt:19:Finished
+data/test2.txt:8:		World
+data/test2.txt:15:Now i finished here!!!

@@ -1,0 +1,15 @@
+Hello World
+
+
+
+
+
+gcc -Wall -Wextra -Werror -pedantic -g -std=c11
+	clang-format -i
+
+#			
+
+	clang-format -n
+
+I finished
+weS

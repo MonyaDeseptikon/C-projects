@@ -1,0 +1,37 @@
+     1	Hello World$
+$
+     2	gcc -Wall -Wextra -Werror -pedantic -g -std=c11$
+     3	^Iclang-format -i$
+$
+     4	#^I^I^I$
+$
+     5	^Iclang-format -n$
+$
+     6	I finished$
+     7	weSHello$
+$
+     8	^I^IWorld$
+$
+     9	I am here$
+$
+    10	Now i finished here!!!$
+$
+    11	test3$
+$
+    12	^Itest3.1$
+    13	test3.2$
+$
+    14	Hello World!!!$
+$
+    15	clang-format -i$
+    16	clang-format -n$
+$
+    17	gcc -Wall -Wextra -Werror -pedantic -g -std=c11 -D_POSIX_C_SOURCE=200809L$
+$
+    18	valgrind --tool=memcheck --leak-check=yes --leak-check=full$
+$
+    19	./s21_cat -e -s -b -t /home/qylejust/Desktop/TestFiles/test1.txt$
+$
+    20	./s21_grep -e pattern /home/qylejust/Desktop/TestFiles/test2.txt -i -n$
+$
+    21	Finished

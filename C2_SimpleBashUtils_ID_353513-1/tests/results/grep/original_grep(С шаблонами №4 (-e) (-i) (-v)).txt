@@ -1,0 +1,45 @@
+data/test1.txt:
+data/test1.txt:
+data/test1.txt:
+data/test1.txt:
+data/test1.txt:
+data/test1.txt:gcc -Wall -Wextra -Werror -pedantic -g -std=c11
+data/test1.txt:	clang-format -i
+data/test1.txt:
+data/test1.txt:#			
+data/test1.txt:
+data/test1.txt:	clang-format -n
+data/test1.txt:
+data/test1.txt:weS
+data/test3.txt:test3
+data/test3.txt:
+data/test3.txt:	test3.1
+data/test3.txt:test3.2
+data/test3.txt:
+data/test3.txt:
+data/test3.txt:clang-format -i
+data/test3.txt:clang-format -n
+data/test3.txt:
+data/test3.txt:gcc -Wall -Wextra -Werror -pedantic -g -std=c11 -D_POSIX_C_SOURCE=200809L
+data/test3.txt:
+data/test3.txt:valgrind --tool=memcheck --leak-check=yes --leak-check=full
+data/test3.txt:
+data/test3.txt:./s21_cat -e -s -b -t /home/qylejust/Desktop/TestFiles/test1.txt
+data/test3.txt:
+data/test3.txt:./s21_grep -e pattern /home/qylejust/Desktop/TestFiles/test2.txt -i -n
+data/test3.txt:
+data/test2.txt:Hello
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:I am here
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
+data/test2.txt:
